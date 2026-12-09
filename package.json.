@@ -1,0 +1,13 @@
+
+{
+  "name": "studyguard-ai-server",
+  "version": "1.0.0",
+  "description": "StudyGuard AI homework analysis server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
